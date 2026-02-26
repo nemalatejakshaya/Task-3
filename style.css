@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 20px;
+    background: rgba(0,0,0,0.3);
+}
+
+section {
+    padding: 40px 20px;
+}
+
+/* ========== CAROUSEL ========== */
+.carousel img {
+    width: 80%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.carousel-buttons button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    background: white;
+    color: #1e3c72;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+.carousel-buttons button:hover {
+    background: #ddd;
+}
+
+/* ========== QUIZ ========== */
+.quiz-box {
+    background: white;
+    color: black;
+    width: 60%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#quizImage {
+    width: 100%;
+    max-height: 200px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+#answers button {
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+    padding: 8px;
+    border: none;
+    background: #2a5298;
+    color: white;
+    cursor: pointer;
+}
+
+#answers button:hover {
+    background: #1e3c72;
+}
+
+.correct {
+    background: green !important;
+}
+
+.wrong {
+    background: red !important;
+}
+
+#nextBtn {
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    background: #1e3c72;
+    color: white;
+    cursor: pointer;
+}
+
+/* ========== PROGRESS BAR ========== */
+.progress-container {
+    width: 100%;
+    background: #ddd;
+    height: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+#progressBar {
+    height: 10px;
+    width: 0%;
+    background: #2a5298;
+    border-radius: 5px;
+}
+
+/* ========== API ========== */
+.api-section button {
+    padding: 10px 20px;
+    border: none;
+    background: white;
+    color: #1e3c72;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#joke {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    .carousel img {
+        width: 95%;
+        height: 250px;
+    }
+
+    .quiz-box {
+        width: 90%;
+    }
+}

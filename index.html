@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Styling & JavaScript</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Advanced Styling and JavaScript </h1>
+</header>
+
+<!-- ========== IMAGE CAROUSEL ========== -->
+<section class="carousel-section">
+    <h2>Image Carousel</h2>
+    <div class="carousel">
+        <img id="carouselImage" src="https://picsum.photos/id/1015/900/400">
+        <div class="carousel-buttons">
+            <button onclick="prevImage()">❮</button>
+            <button onclick="nextImage()">❯</button>
+        </div>
+    </div>
+</section>
+
+<!-- ========== QUIZ SECTION ========== -->
+<section class="quiz-section">
+    <h2>Interactive Quiz</h2>
+    <div class="quiz-box">
+
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div>
+
+        <img id="quizImage" src="" alt="Quiz Image">
+
+        <p id="question"></p>
+        <div id="answers"></div>
+
+        <button id="nextBtn" onclick="nextQuestion()">Next</button>
+
+        <p id="score"></p>
+    </div>
+</section>
+
+<!-- ========== API SECTION ========== -->
+<section class="api-section">
+    <h2>Get Random Joke (API)</h2>
+    <button onclick="getJoke()">Fetch Joke</button>
+    <p id="joke"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
